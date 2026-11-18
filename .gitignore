@@ -1,0 +1,3 @@
+workflow-audit-reports/
+__pycache__/
+*.bak*
